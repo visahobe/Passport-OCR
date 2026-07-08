@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background-color: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide everything in the dashboard except the printable element */
+  #root > :not(#printable-container),
+  #dashboard-main-view,
+  #dashboard-controls,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  #printable-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #printable-visa-checklist {
+    border: none !important;
+    box-shadow: none !important;
+    width: 210mm !important;
+    height: auto !important;
+    background-color: transparent !important;
+    margin: 0 auto !important;
+  }
+}
+

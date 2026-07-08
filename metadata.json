@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Passport OCR & Visa Document Generator",
+  "description": "OCR scanner and refinement dashboard for Bangladesh Passports. Automatically generates beautifully formatted Serbia Work Visa checklists and process guides as PDF.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
